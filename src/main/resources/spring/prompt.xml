@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:mvc="http://www.springframework.org/schema/mvc"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:context="http://www.springframework.org/schema/context"
+	xmlns:util="http://www.springframework.org/schema/util"
+	xsi:schemaLocation="http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+		http://www.springframework.org/schema/mvc http://www.springframework.org/schema/mvc/spring-mvc.xsd
+		http://www.springframework.org/schema/context http://www.springframework.org/schema/context/spring-context.xsd
+		http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util.xsd">
+	
+	<bean id="API_PROMPT_INFO_SETTING" class="java.lang.String" scope="singleton">
+		<constructor-arg value="${prompt.info.setting}"/>
+	</bean>
+	
+	<bean id="API_PROMPT_INFO_CONTENT" class="java.lang.String" scope="singleton">
+		<constructor-arg value="${prompt.info.content}"/>
+	</bean>
+	
+	<bean id="API_PROMPT_SUMMARY_SETTING" class="java.lang.String" scope="singleton">
+		<constructor-arg value="${prompt.summary.setting}"/>
+	</bean>
+	
+	<bean id="API_PROMPT_SUMMARY_CONTENT" class="java.lang.String" scope="singleton">
+		<constructor-arg value="${prompt.summary.content}"/>
+	</bean>
+		
+	<bean id="API_PROMPT_SUMMARY_INFO" class="java.lang.String" scope="singleton">
+		<constructor-arg value="${prompt.summary.info}"/>
+	</bean>
+	
+	<bean id="API_PROMPT_EMAIL_SETTING" class="java.lang.String" scope="singleton">
+		<constructor-arg value="${prompt.email.setting}"/>
+	</bean>
+</beans>
